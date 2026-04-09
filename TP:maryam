@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Mon CV</title>
+</head>
+<body>
+   <div class="container">
+    <h1><p style="text-align: center;"><span style="color:red;">Mon CV</span></p></h1>
+    <h2><span style="color:blue;">Informmation Personnel</span></h2>
+    <p><b><span style="color:green;">Nom et prenom:</span></b> maryam El ibrahimi</p>
+    <p><b><span style="color:green;">Email:</span></b> mary@gmail.com</p>
+    <p><b><span style="color:green;">Téléphone:</span></b> 0706050403</p>
+
+    
+    <h2><span style="color:blue;">Formmation</span></h2>
+    <ul>
+        <li>2026 - Présent : Université (1ère année)</li>
+        <li>2025 : Bac</li>
+    </ul>
+
+    <h2><span style="color:blue;">Compétences</span></h2>
+    <ul>
+        <li>HTML (débutant)</li>
+        <li>CSS (debutant)</li>
+        <li>python</li>
+    </ul>
+
+    <h2><span style="color:blue;">Language</span></h2>
+    <ul>
+        <li>Arabe</li>
+        <li>Français</li>
+        <li>Anglais (basique)</li>
+        <li>Amazigh</li>
+
+    </ul>
+
+    <h2><span style="color:blue;">Expérience</span></h2>
+    <p>Pas encore d'expérience professionnelle.</p>
+</div>
+</body>
+</html>
